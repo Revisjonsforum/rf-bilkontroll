@@ -1,7 +1,9 @@
-# RF Bilkontroll 2
+# RF Bilkontroll 3 – testprototype
 
-Endring fra 1.0: Bilmerke er nå en nedtrekksliste med 20 merker fra FINNs korte filterliste, samt «Annet bilmerke» med fritekst. Modell er eget fritekstfelt. Begge er valgfrie og lagres i samme lokale IndexedDB som tidligere versjon. PDF viser merke og modell samlet.
+- Bilmerke fra 20-valgslisten eller Annet, separat modellfelt.
+- Slett bil fra Åpne/rediger, med bekreftelse. Eksisterende rapporter er historiske øyeblikksbilder og endres ikke.
+- To rapportvalg: kontrollrapport uten bilder (standard) og komplett rapport med bilder.
+- Rettet `article.images is not iterable` i PDF-generering.
+- Rapport uten bilder opprettes uten bildedata i rapportarkivet. Bilder i bilregistreringene beholdes.
 
-**Publisering:** Ta sikkerhetskopi i eksisterende app. Last opp alle fem filene i det eksisterende GitHub-prosjektet `rf-bilkontroll`, i roten av `main`, og velg Commit changes. Ikke slett nettleserdata.
-
-**Begrensninger:** Testprototype. Lokal lagring på én enhet uten synkronisering; PDF-motor lastes fra CDN ved første gangs bruk; e-post sendes via telefonens delemeny, ikke automatisk. Bruk fiktive data under testing. Eldre bilposter beholder fritekst-modellen, og kan få valgt bilmerke ved redigering.
+**Begrensninger:** Komplett PDF bygges fortsatt i ett steg og kan feile med mange bilder. Separate bildeeksporter og PDF i mindre grupper er ikke implementert. Test bare med fiktive opplysninger. Ta sikkerhetskopi før oppdatering. Ikke slett nettleserdata. PDF-motor krever internett ved første innlasting.
