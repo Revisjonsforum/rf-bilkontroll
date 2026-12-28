@@ -1,13 +1,7 @@
-# RF Bilkontroll 1.0
-Separat PWA for revisors fysiske kontroll av bruktbillager. Lagre kontroll, registrer biler uten antall, og knytt bilder av salgsplakat, bil og ekstra bilder til hver bil. Registreringsnummer og VIN er valgfrie. Pris er valgfri. Kontrollretning beholdes.
+# RF Bilkontroll 2
 
-## Publisering
-Opprett et **eget** GitHub-repository, eksempelvis `rf-bilkontroll`, og last opp de fem filene i roten. Aktiver GitHub Pages fra `main` / `(root)`. Ikke last dem opp i `rf-varetelling`, som er en annen app.
+Endring fra 1.0: Bilmerke er nå en nedtrekksliste med 20 merker fra FINNs korte filterliste, samt «Annet bilmerke» med fritekst. Modell er eget fritekstfelt. Begge er valgfrie og lagres i samme lokale IndexedDB som tidligere versjon. PDF viser merke og modell samlet.
 
-## Viktig
-- Testprototype. Ikke bruk reelle kundeopplysninger før sikkerhet og lagring er vurdert.
-- Kontroller og bilder lagres lokalt i IndexedDB på enheten, uten synkronisering. Ta sikkerhetskopi jevnlig. Nettleserdata kan slettes av operativsystem eller bruker.
-- PDF-generering bruker html2pdf.js lastet fra CDN ved første bruk og krever da internett. Offline PDF er ikke garantert. Deling bruker telefonens Web Share API; Outlook velges manuelt. Appen sender ikke selv og bekrefter ikke levering.
-- Rapporter lagres som HTML i lokalt rapportarkiv og gjøres om til PDF ved deling/nedlasting. Test PDF-innhold og sidebrudd ved mange biler/bilder.
-- Bilder skaleres ned for å spare plass; originale bilder bevares ikke i appen.
-- OCR og strekkoder er fjernet.
+**Publisering:** Ta sikkerhetskopi i eksisterende app. Last opp alle fem filene i det eksisterende GitHub-prosjektet `rf-bilkontroll`, i roten av `main`, og velg Commit changes. Ikke slett nettleserdata.
+
+**Begrensninger:** Testprototype. Lokal lagring på én enhet uten synkronisering; PDF-motor lastes fra CDN ved første gangs bruk; e-post sendes via telefonens delemeny, ikke automatisk. Bruk fiktive data under testing. Eldre bilposter beholder fritekst-modellen, og kan få valgt bilmerke ved redigering.
